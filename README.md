@@ -7,6 +7,7 @@ Aquí dejo las skills, prompts y guías que menciono en mis vídeos. Cada recurs
 | Recurso | Tipo | Para qué sirve |
 | --- | --- | --- |
 | [Profesor senior](./recursos/profesor-senior/) | Skill y prompt | Que la IA cuestione tus propuestas y te explique qué ha hecho, qué ha descartado y por qué. |
+| [Red teaming de IA](./recursos/red-teaming-ia/) | Guía, prompts y laboratorio | Poner a prueba un chatbot, encontrar por dónde falla y aprender a protegerlo. |
 
 ## En otros repositorios
 
