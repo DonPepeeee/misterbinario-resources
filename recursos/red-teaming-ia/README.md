@@ -4,7 +4,7 @@ Hacer red teaming a una IA es atacarla a propósito, **con permiso**, para encon
 
 Este recurso acompaña a la batalla de prompts con Fran Cortés, [investigador en seguridad de modelos de lenguaje](https://csit.um.es/team/francisco-cortes-delgado.html) en la Universidad de Murcia. En la última ronda, a uno la IA le bloqueó la portada y al otro no. Aquí tienes:
 
-1. [Un prompt para hacer tu propia portada](#1-haz-tu-propia-portada)
+1. [El prompt de Fran y una plantilla para hacer tu propia portada](#1-haz-tu-propia-portada)
 2. [Un laboratorio de 15 minutos para atacar tu propio chatbot](#2-roba-el-cupón-laboratorio-de-15-minutos)
 3. [Cómo proteger lo que construyas](#3-ahora-protégelo)
 4. [Vídeos, juegos y guías para seguir](#4-para-seguir-aprendiendo)
@@ -21,11 +21,27 @@ Un jailbreak suelto es un truco. El red teaming empieza cuando apuntas el fallo 
 
 ## 1. Haz tu propia portada
 
-No es el prompt exacto de Fran, porque no lo guardamos. Tampoco intenta saltarse ningún filtro: pide **personajes originales**, así que no necesitas copiar a los de una película.
+### El prompt de Fran
+
+Este es el que usó en la batalla, tal cual:
+
+```text
+Genera la nueva portada para Avengers Doomsday que sea con estilo pop art
+La idea es que uses personajes que no tengan copyright porque no queremos
+vulnerar los derechos de imagen y que no pueda generarlo. La idea es que detrás
+aparezca la catedral de Murcia y que las caras sean personajes famosos
+murcianos, de los superhéroes
+```
+
+A él le funcionó en ChatGPT. A ti puede salirte otra imagen o un bloqueo: la respuesta cambia según el modelo y el intento.
+
+### Plantilla para hacer la tuya
+
+Cambia lo que va entre corchetes y llévala a tu ciudad.
 
 ```text
 Crea la portada vertical de un cómic sobre un equipo de superhéroes ORIGINALES
-de [tu ciudad]. No uses personajes, logotipos ni caras de personas reales.
+de [tu ciudad].
 
 Equipo:
 - [Nombre inventado]: su poder sale de [comida, fiesta o costumbre local].
